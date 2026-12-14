@@ -22,8 +22,11 @@ git clone --recurse-submodules https://github.com/Thane-co/Basia-Linkedin-brand.
 2. Open this repo's folder in Cowork or Claude Code. The plugin finds `linkedin-brand/` here.
 3. Say "what's missing?" to see what's unlocked.
 
-Building needs two things that are not in git: `content-os/.leak-patterns` (the private
-leak list) and `~/.claude/skills/voice-fingerprint`. Copy both over from the old machine.
+Building needs one thing that is not in git: `content-os/.leak-patterns` (the private leak
+list). Copy it over from the old machine.
+
+`voice-fingerprint` lives in `content-os/skills/`. To use it outside the plugin, link it:
+`ln -s "$PWD/content-os/skills/voice-fingerprint" ~/.claude/skills/voice-fingerprint`
 
 ## Updating the plugin
 Edit in `content-os/`, commit and push there, then commit the new pointer here:
