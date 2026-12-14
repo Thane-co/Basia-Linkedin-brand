@@ -1,0 +1,3 @@
+[submodule "content-os"]
+	path = content-os
+	url = https://github.com/Thane-co/Linkedin-Content-OS-Plugin.git

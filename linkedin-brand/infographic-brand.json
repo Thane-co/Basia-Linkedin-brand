@@ -1,0 +1,21 @@
+{
+  "name": "Basia Kubicka",
+  "linkedin_url": "https://www.linkedin.com/in/basiakubicka/",
+  "avatar": "avatar.png",
+  "font": "Poppins",
+  "label_font": "JetBrains Mono",
+  "font_weights": "400;500;600;700;800",
+  "colors": {
+    "bg": "#FEFDFA",
+    "surface": "#F4F3F9",
+    "ink": "#16213A",
+    "muted": "#505B76",
+    "accent": "#7B43D4",
+    "accent_2": "#3B6FE0",
+    "accent_3": "#A33EBE",
+    "hairline": "#EFEDE6"
+  },
+  "corner_style": "rounded",
+  "footer_cta": "Follow for more on building with AI",
+  "notes": "Navy ink, purple title accent, blue to violet to magenta card ramp, warm off-white paper with a 40px grid, navy footer. Default since 2026-10-04 (Visual Brand Guide). The orange/green Anton style is paused: use only on explicit request."
+}
